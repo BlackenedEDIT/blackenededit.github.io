@@ -104,6 +104,14 @@ li span { color: var(--soft); font-size: 16px; line-height: 1.4; }
 .line-up img { flex: none; width: clamp(170px, 19vw, 340px); margin-inline: -1.8vw; margin-bottom: -2.4vw; }
 .line-up img:nth-child(4) { z-index: 1; }
 
+/* World 2 */
+.abyss { background: #07050f; }
+.gateway { position: relative; background: #0d0f33; }
+.gateway img { width: 100%; max-height: 1000px; object-fit: cover; object-position: 50% 30%; }
+.gateway::after { content: ''; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(0deg, #07050f, rgb(7 5 15 / 0)); }
+.gateway .say { position: absolute; z-index: 1; left: var(--gut); top: 30%; width: min(25vw, 420px); text-shadow: 0 1px 3px #0a0a26, 0 0 18px #0a0a26; }
+.gateway h2 { font-size: clamp(30px, 3.6vw, 54px); }
+
 /* End */
 .end { display: grid; justify-items: center; gap: 24px; padding: clamp(80px, 9vw, 140px) var(--gut); border-top: 6px solid var(--bronze); background: radial-gradient(ellipse 60% 90% at 50% 0, #1d4a58, rgb(29 74 88 / 0)) var(--rock); text-align: center; }
 .mail { overflow-wrap: anywhere; }
@@ -154,6 +162,10 @@ footer a { display: flex; align-items: center; min-height: 44px; color: var(--te
   .view .say { position: relative; left: auto; top: auto; width: auto; margin-top: -40px; padding: 0 var(--gut) 40px; font-weight: 500; }
   .view h2 { font-size: 36px; }
   .view::after { inset: 0 0 auto; height: auto; aspect-ratio: 900 / 1350; background: linear-gradient(0deg, var(--grass) 0, rgb(31 90 36 / 0) 14%); }
+  .gateway { background: #07050f; }
+  .gateway .say { position: relative; left: auto; top: auto; width: auto; margin-top: -40px; padding: 0 var(--gut) 60px; }
+  .gateway h2 { font-size: 36px; }
+  .gateway::after { inset: 0 0 auto; height: auto; aspect-ratio: 900 / 1350; background: linear-gradient(0deg, #07050f 0, rgb(7 5 15 / 0) 16%); }
   .line-up img { width: 38vw; margin-inline: -5vw; }
 }
 @media (max-width: 560px) {
