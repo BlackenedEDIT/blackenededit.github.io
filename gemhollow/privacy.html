@@ -7,43 +7,19 @@
   <title>Privacy Policy – Gemhollow</title>
 
   <link rel="icon" type="image/png" href="img/gemhollow_mark_sm.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css?v=3" />
+  <meta name="theme-color" content="#0b0818" />
+  <link rel="stylesheet" href="style.css?v=4" />
 </head>
 <body>
 
-  <!-- ═══ NAVBAR ═══════════════════════════════════════════════════════════ -->
-  <nav class="navbar scrolled" id="navbar">
-    <div class="nav-inner">
-      <a class="nav-logo" href="index.html" aria-label="Gemhollow home">
-        <img src="img/gemhollow_mark_sm.png" alt="" aria-hidden="true" />
-        <span class="nav-wordmark">Gemhollow</span>
-      </a>
-      <ul class="nav-menu" id="navMenu">
-        <li><a href="index.html#about">About</a></li>
-        <li><a href="index.html#worlds">Worlds</a></li>
-        <li><a href="index.html#gallery">Gallery</a></li>
-        <li><a href="index.html#contact">Contact</a></li>
-      </ul>
-      <div class="nav-actions">
-        <a class="btn-play" href="https://play.google.com/store/apps/details?id=com.pixelminergame.pixelminer" target="_blank" rel="noopener">
-          <i class="fab fa-google-play"></i> Play Free
-        </a>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </nav>
+  <header class="top">
+    <a class="logo" href="./"><img src="img/gemhollow_mark_sm.png" alt="" width="40" height="40" /><span>Gemhollow</span></a>
+  </header>
 
   <main class="legal">
-    <div class="container legal-inner">
+    <div class="legal-inner">
 
       <header class="legal-head">
-        <span class="eyebrow">Legal</span>
         <h1>Privacy Policy</h1>
         <p class="legal-meta">
           For the Android application <strong>Gemhollow</strong>
@@ -55,7 +31,6 @@
       </header>
 
       <div class="legal-callout">
-        <i class="fas fa-circle-info"></i>
         <p>
           Gemhollow was previously published as <strong>Pixel MineR</strong>. It is the same
           application, the same developer and the same package — only the name and branding changed.
@@ -230,20 +205,15 @@
         </p>
       </section>
 
-      <a class="btn btn-ghost legal-back" href="index.html">
-        <i class="fas fa-arrow-left"></i> Back to Gemhollow
-      </a>
     </div>
   </main>
 
-  <!-- ═══ FOOTER ════════════════════════════════════════════════════════════ -->
-  <footer class="footer footer-slim">
-    <div class="footer-bar">
-      <p>&copy; 2026 Pixel Inc. All rights reserved.</p>
-      <a href="index.html">Home</a>
-    </div>
+  <footer>
+    <nav aria-label="More">
+      <a href="./">Back to Gemhollow</a>
+      <a href="../">More games by Pixel Inc</a>
+    </nav>
+    <p>&copy; 2026 Pixel Inc</p>
   </footer>
-
-  <script src="script.js?v=3"></script>
 </body>
 </html>
