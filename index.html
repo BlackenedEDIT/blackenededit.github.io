@@ -1,497 +1,209 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pixel Inc — Independent Android Game Studio</title>
-  <meta name="description" content="Pixel Inc is an independent Android game studio creating mining adventures, pixel-art arcades, hospital sims, and glass-bridge quiz games including Gemhollow and Pixelcade." />
-
-  <meta property="og:type" content="website" />
-  <meta property="og:title" content="Pixel Inc — Independent Android Game Studio" />
-  <meta property="og:description" content="Explore Gemhollow, Pixelcade, Medical Maladies, Genuine or Fake: Logo Quiz, Flag Quiz, Quiz Bridge, Fright Bridge, and Santa's Bridge." />
-  <meta property="og:image" content="https://blackenededit.github.io/gemhollow/img/share.jpg" />
-  <meta property="og:url" content="https://blackenededit.github.io/" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23141922'/%3E%3Crect x='7' y='7' width='8' height='8' rx='1.5' fill='%23f5b041'/%3E%3Crect x='17' y='7' width='8' height='8' rx='1.5' fill='%232ec4b6'/%3E%3Crect x='7' y='17' width='8' height='8' rx='1.5' fill='%232ec4b6' opacity='0.7'/%3E%3Crect x='17' y='17' width='8' height='8' rx='1.5' fill='%23f4f1ea' opacity='0.25'/%3E%3C/svg%3E" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pixel Inc: Independent Android Games</title>
+  <meta name="description" content="Pixel Inc is a one-person studio making games for Android: Gemhollow, Pixelcade, Medical Maladies and a set of glass-bridge quizzes.">
+  <link rel="canonical" href="https://blackenededit.github.io/">
+  <meta name="theme-color" content="#ff6a45">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Pixel Inc">
+  <meta property="og:title" content="Pixel Inc: Independent Android Games">
+  <meta property="og:description" content="Mines, arcades and very silly hospitals. Meet the games from a one-person Android studio.">
+  <meta property="og:image" content="https://blackenededit.github.io/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Characters from the Pixel Inc games standing in a line">
+  <meta property="og:url" content="https://blackenededit.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/pixel-inc.svg">
+  <link rel="preload" href="assets/fonts/unbounded.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/onest.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 
-  <!-- ═══ NAVBAR ═══════════════════════════════════════════════════════════ -->
-  <header class="navbar" id="navbar">
-    <div class="container nav-inner">
-      <a class="brand" href="#top" aria-label="Pixel Inc home">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32" width="28" height="28">
-            <rect width="32" height="32" rx="7" fill="#1b222e" />
-            <rect x="6" y="6" width="9" height="9" rx="1.5" fill="#f5b041" />
-            <rect x="17" y="6" width="9" height="9" rx="1.5" fill="#2ec4b6" />
-            <rect x="6" y="17" width="9" height="9" rx="1.5" fill="#2ec4b6" opacity="0.65" />
-            <rect x="17" y="17" width="9" height="9" rx="1.5" fill="#f4f1ea" opacity="0.2" />
-          </svg>
-        </span>
-        <span class="brand-name">Pixel <span>Inc</span></span>
-      </a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5 2.8v18.4a1 1 0 0 0 1.5.9l15.6-9.2a1 1 0 0 0 0-1.8L6.5 1.9A1 1 0 0 0 5 2.8z"/></symbol>
+  <symbol id="youtube" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M5 4.5h14a4 4 0 0 1 4 4v7a4 4 0 0 1-4 4H5a4 4 0 0 1-4-4v-7a4 4 0 0 1 4-4zM9.8 8.2v7.6l6.4-3.8z"/></symbol>
+  <symbol id="tiktok" viewBox="0 0 24 24"><path d="M12.5 2h3.6c.3 2.6 1.8 4.2 4.4 4.4V10c-1.6 0-3-.5-4.3-1.4v6.9a6.5 6.5 0 1 1-7.6-6.4v3.8a2.8 2.8 0 1 0 3.9 2.6z"/></symbol>
+  <symbol id="instagram" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6zm5.3-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"/></symbol>
+</svg>
 
-      <nav class="nav-links" id="navMenu" aria-label="Primary navigation">
-        <a href="#featured">Featured</a>
-        <a href="#games">All Games</a>
-        <a href="#studio">Studio</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<header class="hero" id="top">
+  <div class="bar">
+    <a class="brand" href="#top"><img src="assets/pixel-inc.svg" alt="" width="36" height="36">Pixel Inc</a>
+    <nav aria-label="Sections">
+      <a href="#games">Games</a>
+      <a href="#quizzes">Quizzes</a>
+      <a href="#studio">Studio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+  <div class="intro">
+    <h1>Mines, arcades and very silly hospitals</h1>
+    <div>
+      <p>Pixel Inc is a one-person studio making games for Android. Six are free to download on Google Play now, and two more are on the way.</p>
+      <a class="btn" href="#games">See the games</a>
+    </div>
+  </div>
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/cast-small.webp" width="960" height="700">
+    <img class="cast" src="assets/cast.webp" width="2060" height="700" fetchpriority="high" alt="Characters from the games in a line: dwarf miners and their pets, a claw machine, hospital staff and a small blue bridge runner">
+  </picture>
+</header>
 
-      <div class="nav-actions">
-        <a class="btn btn-sm btn-primary" href="#games">Explore Games</a>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
-          <span></span><span></span><span></span>
-        </button>
+<main>
+  <div id="games">
+  <section class="gem" id="featured" aria-labelledby="gem-h">
+    <picture>
+      <source media="(max-width: 860px)" srcset="gemhollow/img/hero-tall.webp">
+      <img class="scene" src="gemhollow/img/hero.webp" alt="" loading="lazy">
+    </picture>
+    <div class="copy">
+      <h2 id="gem-h"><img src="gemhollow/img/logo.webp" width="1200" height="630" alt="Gemhollow" loading="lazy"></h2>
+      <p class="lead">Dig your own way down through a mine full of gems.</p>
+      <p>Craft better gear, bring a pet along, solve ancient vaults and follow a story of 58 quests across two worlds. Made to play with one hand.</p>
+      <div class="acts">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminergame.pixelminer" target="_blank" rel="noopener"><svg><use href="#play"/></svg>Get it on Google Play</a>
+        <a class="more" href="gemhollow/">Explore Gemhollow</a>
       </div>
     </div>
-  </header>
+  </section>
 
-  <main id="top">
-
-    <!-- ═══ HERO ═════════════════════════════════════════════════════════════ -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Independent Android Game Studio</p>
-          <h1>Hand-crafted games built to play, not to wait.</h1>
-          <p class="hero-sub">
-            Pixel Inc makes focused, replayable mobile games — from deep mining adventures and forty-cabinet pixel arcades to fast-paced glass-bridge quizzes.
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#games">
-              <i class="fas fa-gamepad"></i> Browse All 8 Games
-            </a>
-            <a class="btn btn-secondary" href="gemhollow/">
-              <i class="fas fa-gem"></i> Visit Gemhollow
-            </a>
-          </div>
-          <dl class="hero-stats">
-            <div>
-              <dt>8</dt>
-              <dd>Game Titles</dd>
-            </div>
-            <div>
-              <dt>6</dt>
-              <dd>Live on Google Play</dd>
-            </div>
-            <div>
-              <dt>0</dt>
-              <dd>Ads Mid-Game</dd>
-            </div>
-          </dl>
-        </div>
-
-        <div class="hero-showcase" aria-hidden="true">
-          <a href="gemhollow/" class="showcase-card showcase-main" tabindex="-1">
-            <img src="gemhollow/img/card-mine.webp" alt="Gemhollow mine" />
-            <div class="showcase-caption">
-              <span>Gemhollow</span>
-              <small>Mining Adventure</small>
-            </div>
-          </a>
-          <a href="https://blackenededit.github.io/Pixelcade/" class="showcase-card showcase-sub-a" tabindex="-1">
-            <img src="assets/pixelcade-hub.png" alt="Pixelcade arcade floor" />
-            <div class="showcase-caption">
-              <span>Pixelcade</span>
-              <small>40-Machine Arcade</small>
-            </div>
-          </a>
-          <a href="https://blackenededit.github.io/Logo-Quiz/" class="showcase-card showcase-sub-b" tabindex="-1">
-            <img src="assets/logo-quiz-shot.png" alt="Logo Quiz gameplay" />
-            <div class="showcase-caption">
-              <span>Logo Quiz</span>
-              <small>Spot the Fake</small>
-            </div>
-          </a>
-        </div>
+  <section class="cade" aria-labelledby="cade-h">
+    <div class="copy">
+      <h2 id="cade-h">Pixelcade</h2>
+      <p class="lead">A whole seaside arcade in your pocket.</p>
+      <p>Play 52 skill-based machines across the arcade, the pier, the funfair and a space-station deck. Win tickets on claw grabbers, coin pushers and stackers, then spend them on prizes for your own arcade.</p>
+      <div class="acts">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.pixelcade" target="_blank" rel="noopener"><svg><use href="#play"/></svg>Get it on Google Play</a>
+        <a class="more" href="https://blackenededit.github.io/Pixelcade/">Explore Pixelcade</a>
       </div>
-    </section>
+    </div>
+    <div class="screens">
+      <img src="assets/pixelcade-hub.webp" width="720" height="1280" alt="The Pixelcade arcade floor, with rows of neon machines and a prize counter" loading="lazy">
+      <img src="assets/pixelcade-claw.webp" width="720" height="1280" alt="The Claw Grabber machine, full of prizes" loading="lazy">
+    </div>
+  </section>
 
-    <!-- ═══ FEATURED RELEASES ════════════════════════════════════════════════ -->
-    <section class="section" id="featured">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Flagship Releases</p>
-          <h2>Featured Games</h2>
-          <p class="section-sub">Our two flagship worlds — free to download on Google Play right now.</p>
-        </div>
-
-        <div class="featured-grid">
-          <article class="featured-card">
-            <div class="featured-media">
-              <img src="gemhollow/img/card-mine.webp" alt="Mining deep inside Gemhollow" loading="lazy" />
-              <span class="status-tag status-live">Live on Google Play</span>
-            </div>
-            <div class="featured-body">
-              <div class="game-title-row">
-                <img class="game-icon" src="gemhollow/img/gemhollow_mark_sm.png" alt="Gemhollow icon" width="48" height="48" />
-                <div>
-                  <h3>Gemhollow</h3>
-                  <span class="game-genre">Mining Adventure</span>
-                </div>
-              </div>
-              <p>
-                Dig your own way down through a mine full of gems. Craft better gear, bring a pet along, solve ancient vaults and follow a story of 58 quests across two worlds. Made to play with one hand.
-              </p>
-              <div class="card-actions">
-                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.pixelminergame.pixelminer" target="_blank" rel="noopener">
-                  <i class="fab fa-google-play"></i> Google Play
-                </a>
-                <a class="btn btn-secondary" href="gemhollow/">
-                  Game Page <i class="fas fa-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-
-          <article class="featured-card">
-            <div class="featured-media">
-              <img src="assets/pixelcade-claw.png" alt="Claw Grabber cabinet in Pixelcade" loading="lazy" />
-              <span class="status-tag status-live">Live on Google Play</span>
-            </div>
-            <div class="featured-body">
-              <div class="game-title-row">
-                <span class="game-icon game-icon-svg" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" width="48" height="48">
-                    <rect width="16" height="16" rx="3" fill="#0a0a18" />
-                    <rect x="3" y="2" width="10" height="9" fill="#22e0f0" />
-                    <rect x="5" y="4" width="6" height="5" fill="#131028" />
-                    <rect x="6" y="12" width="4" height="2" fill="#ff2e88" />
-                  </svg>
-                </span>
-                <div>
-                  <h3>Pixelcade</h3>
-                  <span class="game-genre">Seaside Pixel-Art Arcade</span>
-                </div>
-              </div>
-              <p>
-                Walk the arcade floor, pier, and funfair across forty skill-based machines. Win tickets on claw grabbers, coin pushers, and stackers, then customize your own arcade with prizes.
-              </p>
-              <div class="card-actions">
-                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.pixelcade" target="_blank" rel="noopener">
-                  <i class="fab fa-google-play"></i> Google Play
-                </a>
-                <a class="btn btn-secondary" href="https://blackenededit.github.io/Pixelcade/">
-                  Game Page <i class="fas fa-arrow-right"></i>
-                </a>
-              </div>
-            </div>
-          </article>
-        </div>
+  <section class="med" aria-labelledby="med-h">
+    <picture>
+      <img class="scene" src="medical-maladies/img/hospital.webp" alt="A busy hospital seen from above" loading="lazy">
+    </picture>
+    <div class="copy">
+      <p class="soon">Coming soon</p>
+      <h2 id="med-h">Medical Maladies</h2>
+      <p class="lead">Build, staff and barely control 12 very silly hospitals.</p>
+      <p>Cure patients of things no textbook covers, keep the staff roughly in order and try not to run out of money. One price, no adverts, and it plays offline.</p>
+      <div class="acts">
+        <a class="btn" href="medical-maladies/">Explore Medical Maladies</a>
       </div>
-    </section>
+    </div>
+  </section>
+  </div>
 
-    <!-- ═══ ALL GAMES CATALOG ════════════════════════════════════════════════ -->
-    <section class="section section-alt" id="games">
-      <div class="container">
-        <div class="section-head section-head-row">
-          <div>
-            <p class="eyebrow">Catalog</p>
-            <h2>All Pixel Inc Games</h2>
-          </div>
-          <div class="filter-bar" role="tablist" aria-label="Filter games by category">
-            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All (8)</button>
-            <button class="filter-btn" data-filter="adventure" role="tab" aria-selected="false">RPG, Arcade &amp; Sim</button>
-            <button class="filter-btn" data-filter="quiz" role="tab" aria-selected="false">Quiz &amp; Bridge</button>
-          </div>
-        </div>
-
-        <div class="games-grid" id="gamesGrid">
-
-          <!-- 1. Gemhollow -->
-          <article class="game-card" data-category="adventure">
-            <div class="game-thumb">
-              <img src="gemhollow/img/card-town.webp" alt="Gemhollow surface hub" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="gemhollow/img/gemhollow_mark_sm.png" alt="" width="36" height="36" />
-                <div>
-                  <h3>Gemhollow</h3>
-                  <span>Mining Adventure</span>
-                </div>
-              </div>
-              <p>Dig for gems, upgrade your gear, bring a pet along, and solve ancient vaults across two underground worlds.</p>
-              <div class="game-links">
-                <a href="gemhollow/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminergame.pixelminer" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 2. Pixelcade -->
-          <article class="game-card" data-category="adventure">
-            <div class="game-thumb">
-              <img src="assets/pixelcade-hub.png" alt="Pixelcade arcade hub" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <span class="game-icon-sm" aria-hidden="true">
-                  <svg viewBox="0 0 16 16" width="36" height="36">
-                    <rect width="16" height="16" rx="3" fill="#0a0a18" />
-                    <rect x="3" y="2" width="10" height="9" fill="#22e0f0" />
-                    <rect x="5" y="4" width="6" height="5" fill="#131028" />
-                    <rect x="6" y="12" width="4" height="2" fill="#ff2e88" />
-                  </svg>
-                </span>
-                <div>
-                  <h3>Pixelcade</h3>
-                  <span>Pixel-Art Arcade</span>
-                </div>
-              </div>
-              <p>Forty skill-based arcade machines across three locations, with tickets, trophies, and a customizable hub.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Pixelcade/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminerinc.pixelcade" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 3. Medical Maladies -->
-          <article class="game-card" data-category="adventure">
-            <div class="game-thumb">
-              <img src="medical-maladies/img/card.webp" alt="Medical Maladies: a busy hospital seen from above" loading="lazy" />
-              <span class="status-tag status-soon">Coming Soon</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="medical-maladies/img/icon.png" alt="" width="36" height="36" />
-                <div>
-                  <h3>Medical Maladies</h3>
-                  <span>Hospital Sim</span>
-                </div>
-              </div>
-              <p>Build, staff and barely control 12 very silly hospitals. One price, no adverts, and it plays offline.</p>
-              <div class="game-links">
-                <a href="medical-maladies/">Visit Page <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 4. Genuine or Fake: Logo Quiz -->
-          <article class="game-card" data-category="quiz">
-            <div class="game-thumb">
-              <img src="assets/logo-quiz-shot.png" alt="Genuine or Fake: Logo Quiz gameplay" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="assets/logo-quiz-icon.svg" alt="" width="36" height="36" />
-                <div>
-                  <h3>Genuine or Fake: Logo Quiz</h3>
-                  <span>Spot-the-Difference</span>
-                </div>
-              </div>
-              <p>Two logos, one real and one doctored. Tap the genuine mark across 2,800+ brands before the glass breaks.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Logo-Quiz/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminerinc.logoquiz" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 5. Flag Quiz -->
-          <article class="game-card" data-category="quiz">
-            <div class="game-thumb">
-              <img src="assets/flag-quiz-shot.png" alt="Flag Quiz gameplay" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="assets/flag-quiz-icon.svg" alt="" width="36" height="36" />
-                <div>
-                  <h3>Flag Quiz: Spot the difference</h3>
-                  <span>Geography Bridge</span>
-                </div>
-              </div>
-              <p>One real world flag, one subtly altered copy. Pick the authentic flag to cross each step of the glass bridge.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Flag-Quiz/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminerinc.flagquiz" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 6. Quiz Bridge -->
-          <article class="game-card" data-category="quiz">
-            <div class="game-thumb">
-              <img src="assets/quiz-bridge-shot.png" alt="Quiz Bridge gameplay" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="assets/quiz-bridge-icon.svg" alt="" width="36" height="36" />
-                <div>
-                  <h3>Quiz Bridge</h3>
-                  <span>Endless Trivia Runner</span>
-                </div>
-              </div>
-              <p>Step onto the right answer board to advance. One wrong answer and the studio kills the light.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Quiz-Bridge/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminerinc.quizbridge" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 7. Fright Bridge -->
-          <article class="game-card" data-category="quiz">
-            <div class="game-thumb">
-              <img src="assets/fright-bridge-shot.png" alt="Fright Bridge home screen" loading="lazy" />
-              <span class="status-tag status-live">Google Play</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="assets/fright-bridge-icon.svg" alt="" width="36" height="36" />
-                <div>
-                  <h3>Fright Bridge</h3>
-                  <span>Halloween Bridge Runner</span>
-                </div>
-              </div>
-              <p>A haunted bridge runner combining spot-the-fake challenges, true-or-false, and odd-one-out rounds.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Game-X/">Visit Page <i class="fas fa-arrow-right"></i></a>
-                <a href="https://play.google.com/store/apps/details?id=com.pixelminerinc.halloween_quiz" target="_blank" rel="noopener">Play Store</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- 8. Santa's Bridge -->
-          <article class="game-card" data-category="quiz">
-            <div class="game-thumb">
-              <img src="assets/santas-bridge-shot.png" alt="Santa's Bridge home screen" loading="lazy" />
-              <span class="status-tag status-soon">Coming Soon</span>
-            </div>
-            <div class="game-body">
-              <div class="game-meta">
-                <img class="game-icon-sm" src="assets/santas-bridge-icon.svg" alt="" width="36" height="36" />
-                <div>
-                  <h3>Santa’s Bridge</h3>
-                  <span>Festive Quiz Runner</span>
-                </div>
-              </div>
-              <p>Cross the winter bridge with holiday trivia, true-or-false boards, and three-pane odd-one-out rounds.</p>
-              <div class="game-links">
-                <a href="https://blackenededit.github.io/Christmas-Quiz/">Visit Page <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ STUDIO VALUES ════════════════════════════════════════════════════ -->
-    <section class="section" id="studio">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">How We Build</p>
-          <h2>No energy timers. No ads mid-game.</h2>
-          <p class="section-sub">Every Pixel Inc title is designed around fair progression and immediate gameplay.</p>
-        </div>
-
-        <div class="pillars-grid">
-          <div class="pillar">
-            <div class="pillar-num">01</div>
-            <h3>No Ads Mid-Game</h3>
-            <p>We never interrupt a run or mining trip with an ad. Rewarded ads play only when you choose one for a revive or bonus. Gemhollow can also show an ad when you come back to it after more than five minutes away.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num">02</div>
-            <h3>Skill Over Spend</h3>
-            <p>High scores, vault clears, and arcade trophies are earned through timing, knowledge, and practice — never pay-to-win shortcuts.</p>
-          </div>
-          <div class="pillar">
-            <div class="pillar-num">03</div>
-            <h3>Local-First &amp; Offline Ready</h3>
-            <p>No mandatory accounts or always-online DRM. Pick up your phone anywhere and jump straight back into your save.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ═══ CONTACT ══════════════════════════════════════════════════════════ -->
-    <section class="section section-alt" id="contact">
-      <div class="container contact-box">
+  <section class="quiz" id="quizzes" aria-labelledby="quiz-h">
+    <div class="head">
+      <h2 id="quiz-h">Five ways to fall off a bridge</h2>
+      <p>Pick the right answer to take the next step. Pick the wrong one and the glass gives way.</p>
+    </div>
+    <ul>
+      <li style="--c:#c9a2ff">
+        <img class="shot" src="assets/logo-quiz-shot.webp" width="540" height="1169" alt="Logo Quiz: two versions of each logo on a glass bridge" loading="lazy">
         <div>
-          <p class="eyebrow">Get In Touch</p>
-          <h2>Have feedback, a bug report, or an enquiry?</h2>
-          <p class="section-sub">We read every email. Reach out directly and let us know which game you're playing.</p>
+          <h3>Genuine or Fake: Logo Quiz</h3>
+          <p>One is real, one is doctored. Brands, flags and emoji across 13 categories.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.logoquiz" target="_blank" rel="noopener" aria-label="Logo Quiz on Google Play"><svg><use href="#play"/></svg>Google Play</a>
+          <a class="more" href="https://blackenededit.github.io/Logo-Quiz/" aria-label="About Logo Quiz">About the game</a>
         </div>
-        <div class="contact-actions">
-          <a class="btn btn-primary" href="mailto:pixelminerinc@gmail.com">
-            <i class="fas fa-envelope"></i> pixelminerinc@gmail.com
-          </a>
-          <a class="btn btn-secondary" href="https://youtube.com/@pixelincgames" target="_blank" rel="noopener">
-            <i class="fab fa-youtube"></i> YouTube
-          </a>
-          <a class="btn btn-secondary" href="https://www.tiktok.com/@pixel.inc.games" target="_blank" rel="noopener">
-            <i class="fab fa-tiktok"></i> TikTok
-          </a>
-          <a class="btn btn-secondary" href="https://www.instagram.com/pixel.inc.games" target="_blank" rel="noopener">
-            <i class="fab fa-instagram"></i> Instagram
-          </a>
+      </li>
+      <li style="--c:#7fc4ff">
+        <img class="shot" src="assets/flag-quiz-shot.webp" width="540" height="1169" alt="Flag Quiz: two versions of each flag on a glass bridge" loading="lazy">
+        <div>
+          <h3>Flag Quiz: Spot the difference</h3>
+          <p>A real flag beside a subtly altered copy. 270 flags from seven regions.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.flagquiz" target="_blank" rel="noopener" aria-label="Flag Quiz on Google Play"><svg><use href="#play"/></svg>Google Play</a>
+          <a class="more" href="https://blackenededit.github.io/Flag-Quiz/" aria-label="About Flag Quiz">About the game</a>
         </div>
-      </div>
-    </section>
+      </li>
+      <li style="--c:#ffd75a">
+        <img class="shot" src="assets/quiz-bridge-shot.webp" width="540" height="1169" alt="Quiz Bridge: a question with two answers to step onto" loading="lazy">
+        <div>
+          <h3>Quiz Bridge</h3>
+          <p>General knowledge under the studio lights, with a fresh Daily Ten.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.quizbridge" target="_blank" rel="noopener" aria-label="Quiz Bridge on Google Play"><svg><use href="#play"/></svg>Google Play</a>
+          <a class="more" href="https://blackenededit.github.io/Quiz-Bridge/" aria-label="About Quiz Bridge">About the game</a>
+        </div>
+      </li>
+      <li style="--c:#ff9447">
+        <img class="shot" src="assets/fright-bridge-shot.webp" width="540" height="1106" alt="Fright Bridge home screen with three game modes" loading="lazy">
+        <div>
+          <h3>Fright Bridge</h3>
+          <p>A haunted crossing with riddles, true or false and odd one out.</p>
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.pixelminerinc.halloween_quiz" target="_blank" rel="noopener" aria-label="Fright Bridge on Google Play"><svg><use href="#play"/></svg>Google Play</a>
+          <a class="more" href="https://blackenededit.github.io/Game-X/" aria-label="About Fright Bridge">About the game</a>
+        </div>
+      </li>
+      <li style="--c:#6fdca6">
+        <img class="shot" src="assets/santas-bridge-shot.webp" width="540" height="1106" alt="Santa’s Bridge home screen with three game modes" loading="lazy">
+        <div>
+          <h3>Santa’s Bridge</h3>
+          <p>A winter crossing with festive trivia and Christmas riddles.</p>
+          <p class="soon">Coming soon</p>
+          <a class="more" href="https://blackenededit.github.io/Christmas-Quiz/" aria-label="About Santa’s Bridge">About the game</a>
+        </div>
+      </li>
+    </ul>
+  </section>
 
-  </main>
-
-  <!-- ═══ FOOTER ═══════════════════════════════════════════════════════════ -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <a class="brand" href="#top">
-          <span class="brand-name">Pixel <span>Inc</span></span>
-        </a>
-        <p>Independent Android game studio. Makers of Gemhollow, Pixelcade, and the Bridge Quiz series.</p>
+  <section class="studio" id="studio" aria-labelledby="studio-h">
+    <h2 id="studio-h">Made by one person, for people who like to play</h2>
+    <div class="facts">
+      <div>
+        <h3>No ads mid-game</h3>
+        <p>Runs and mining trips are never interrupted. Rewarded ads play only when you choose one. Gemhollow can also show an ad when you come back after more than five minutes away.</p>
       </div>
-      <div class="footer-cols">
-        <div class="footer-col">
-          <h4>Flagships</h4>
-          <a href="gemhollow/">Gemhollow</a>
-          <a href="https://blackenededit.github.io/Pixelcade/">Pixelcade</a>
-          <a href="medical-maladies/">Medical Maladies</a>
-        </div>
-        <div class="footer-col">
-          <h4>Quiz &amp; Bridge</h4>
-          <a href="https://blackenededit.github.io/Logo-Quiz/">Logo Quiz</a>
-          <a href="https://blackenededit.github.io/Flag-Quiz/">Flag Quiz</a>
-          <a href="https://blackenededit.github.io/Quiz-Bridge/">Quiz Bridge</a>
-          <a href="https://blackenededit.github.io/Game-X/">Fright Bridge</a>
-          <a href="https://blackenededit.github.io/Christmas-Quiz/">Santa’s Bridge</a>
-        </div>
-        <div class="footer-col">
-          <h4>Social</h4>
-          <a href="https://youtube.com/@pixelincgames" target="_blank" rel="noopener">YouTube</a>
-          <a href="https://www.tiktok.com/@pixel.inc.games" target="_blank" rel="noopener">TikTok</a>
-          <a href="https://www.instagram.com/pixel.inc.games" target="_blank" rel="noopener">Instagram</a>
-        </div>
-        <div class="footer-col">
-          <h4>Studio</h4>
-          <a href="mailto:pixelminerinc@gmail.com">Email</a>
-          <a href="gemhollow/privacy.html">Gemhollow Privacy</a>
-          <a href="https://blackenededit.github.io/Pixelcade/privacy.html">Pixelcade Privacy</a>
-          <a href="medical-maladies/privacy.html">Medical Maladies Privacy</a>
-        </div>
+      <div>
+        <h3>No energy timers</h3>
+        <p>Play for two minutes or two hours. Nothing makes you stop and wait before you can have another go.</p>
+      </div>
+      <div>
+        <h3>No account needed</h3>
+        <p>There is nothing to sign up for. Open the game and carry on from your save.</p>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <p>&copy; 2026 Pixel Inc. All rights reserved.</p>
-    </div>
-  </footer>
+  </section>
+</main>
 
-  <script src="script.js"></script>
+<footer id="contact">
+  <div class="talk">
+    <div>
+      <h2>Found a bug, or have an idea?</h2>
+      <p>Every email gets read. Say which game you are playing.</p>
+      <a class="btn" href="mailto:pixelminerinc@gmail.com">pixelminerinc@gmail.com</a>
+    </div>
+    <img src="medical-maladies/img/barry.webp" width="232" height="680" alt="" loading="lazy">
+  </div>
+  <div class="foot">
+    <div class="social">
+      <a href="https://youtube.com/@pixelincgames" target="_blank" rel="noopener"><svg><use href="#youtube"/></svg>YouTube</a>
+      <a href="https://www.tiktok.com/@pixel.inc.games" target="_blank" rel="noopener"><svg><use href="#tiktok"/></svg>TikTok</a>
+      <a href="https://www.instagram.com/pixel.inc.games" target="_blank" rel="noopener"><svg><use href="#instagram"/></svg>Instagram</a>
+    </div>
+    <div class="legal">
+      <span>Privacy:</span>
+      <a href="gemhollow/privacy.html">Gemhollow</a>
+      <a href="https://blackenededit.github.io/Pixelcade/privacy.html">Pixelcade</a>
+      <a href="medical-maladies/privacy.html">Medical Maladies</a>
+      <a href="https://blackenededit.github.io/Logo-Quiz/privacy.html">Logo Quiz</a>
+      <a href="https://blackenededit.github.io/Flag-Quiz/privacy.html">Flag Quiz</a>
+      <a href="https://blackenededit.github.io/Quiz-Bridge/privacy.html">Quiz Bridge</a>
+      <a href="https://blackenededit.github.io/Game-X/privacy.html">Fright Bridge</a>
+    </div>
+    <p>&copy; 2026 Pixel Inc</p>
+  </div>
+</footer>
 </body>
 </html>
