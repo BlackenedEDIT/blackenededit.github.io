@@ -1,0 +1,27 @@
+/* Random Search. The colours and lettering of the officer's terminal. */
+@font-face { font-family: 'Barlow Condensed'; font-weight: 600; font-display: swap; src: url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); }
+@font-face { font-family: 'Barlow Condensed'; font-weight: 700; font-display: swap; src: url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #0f1a21; color: #dfe7ea; font: 400 18px/1.6 system-ui, sans-serif; }
+h1, h2, p, ul { margin: 0; }
+h1, h2, header p { color: #fff; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; line-height: 1.05; }
+a { color: #8fd0ea; text-underline-offset: .18em; overflow-wrap: anywhere; }
+:focus-visible { outline: 3px solid #e9a23b; outline-offset: 3px; border-radius: 3px; }
+header { background: linear-gradient(#24404d, #13232c); border-bottom: 4px solid #e9a23b; }
+header div { display: flex; align-items: center; gap: 16px; max-width: 800px; margin: auto; padding: 18px 20px; }
+header img { border-radius: 14px; }
+header p { font-size: 32px; text-transform: uppercase; }
+header span { display: block; margin-top: 3px; color: #e9a23b; font-size: 21px; font-weight: 600; text-transform: none; }
+main { max-width: 800px; margin: auto; padding: 48px 20px 72px; }
+h1 { font-size: clamp(44px, 8vw, 64px); }
+h2 { margin-bottom: 10px; font-size: 30px; }
+.meta { margin: 14px 0 28px; color: #a9b9c1; font-size: 16px; overflow-wrap: anywhere; }
+.short { padding: 22px 24px; border-left: 5px solid #e9a23b; border-radius: 4px; background: #1d333e; color: #fff; font-size: 20px; line-height: 1.5; }
+section { padding-top: 36px; }
+section p + p, section ul, section ul + p { margin-top: 12px; }
+section ul { padding-left: 22px; }
+footer { padding: 28px 20px 36px; background: #0a1217; color: #a9b9c1; font-size: 16px; }
+footer nav, footer p { max-width: 760px; margin: auto; }
+footer nav { display: flex; flex-wrap: wrap; gap: 0 32px; }
+footer a { display: flex; align-items: center; min-height: 44px; font-weight: 600; }
